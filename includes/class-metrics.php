@@ -1,5 +1,5 @@
 <?php
-namespace Coetrappers\CoetrappersPerformanceAudit;
+namespace Codetrappers\CodetrappersPerformanceAudit;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

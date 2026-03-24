@@ -1,12 +1,12 @@
 <?php
-namespace Coetrappers\CoetrappersPerformanceAudit;
+namespace Codetrappers\CodetrappersPerformanceAudit;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class CoetrappersPerformanceAuditPlugin {
-	const OPTION_KEY = 'coetrappers-performance-audit_settings';
+class CodetrappersPerformanceAuditPlugin {
+	const OPTION_KEY = 'codetrappers-performance-audit_settings';
 
 	public function boot() {
 		add_action( 'init', array( $this, 'register_post_meta' ) );
@@ -17,7 +17,7 @@ class CoetrappersPerformanceAuditPlugin {
 	public function register_post_meta() {
 		register_post_meta(
 			'',
-			'_coetrappers-performance-audit_status',
+			'_codetrappers-performance-audit_status',
 			array(
 				'show_in_rest'      => true,
 				'single'            => true,
@@ -63,7 +63,7 @@ class CoetrappersPerformanceAuditPlugin {
 
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 
-		if ( ! $screen || 'settings_page_coetrappers-performance-audit' === $screen->id ) {
+		if ( ! $screen || 'settings_page_codetrappers-performance-audit' === $screen->id ) {
 			return;
 		}
 
@@ -75,7 +75,7 @@ class CoetrappersPerformanceAuditPlugin {
 
 		printf(
 			'<div class="notice notice-info"><p>%s</p></div>',
-			esc_html__( 'Coetrappers Performance Audit starter is active. Extend the bootstrap logic in includes/class-coetrappers-performance-audit.php.', 'coetrappers-performance-audit' )
+			esc_html__( 'Codetrappers Performance Audit starter is active. Extend the bootstrap logic in includes/class-codetrappers-performance-audit.php.', 'codetrappers-performance-audit' )
 		);
 	}
 }

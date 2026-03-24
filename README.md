@@ -1,12 +1,12 @@
-# Coetrappers Performance Audit
+# Codetrappers Performance Audit
 
-`coetrappers-performance-audit` is a performance auditing plugin for the Coetrappers project set.
+`codetrappers-performance-audit` is a performance auditing plugin for the Codetrappers project set.
 Starter plugin for capturing and reviewing WordPress performance metrics.
 The codebase is scaffolded to be a clean starting point, not a complete production feature.
 
 ## Project Summary
 
-- Slug: `coetrappers-performance-audit`
+- Slug: `codetrappers-performance-audit`
 - Type: Performance auditing plugin
 - Focus: performance, audit, monitoring
 
@@ -30,8 +30,8 @@ The codebase is scaffolded to be a clean starting point, not a complete producti
 
 ## How To Extend It
 
-- Activate `coetrappers-performance-audit` from the Plugins screen.
-- Use `coetrappers-performance-audit.php` as the primary bootstrap file for extension work.
+- Activate `codetrappers-performance-audit` from the Plugins screen.
+- Use `codetrappers-performance-audit.php` as the primary bootstrap file for extension work.
 - Keep feature logic inside dedicated classes rather than expanding the root file.
 
 ## Development Notes
