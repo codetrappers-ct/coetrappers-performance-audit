@@ -1,0 +1,14 @@
+{
+  "name": "coetrappers/coetrappers-performance-audit",
+  "description": "Starter plugin for capturing and reviewing WordPress performance metrics.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Coetrappers\\\\CoetrappersPerformanceAudit\\\\": "includes/"
+    }
+  }
+}
